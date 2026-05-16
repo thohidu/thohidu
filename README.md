@@ -1,19 +1,3 @@
-## Hi there 👋
-
-<!--
-**thohidu/thohidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <!-- Header -->
 <div align="center">
 
@@ -96,7 +80,7 @@ const thohid = {
 
 ### 🌱 The Journey
 
-I'm not from a CS background. I'm learning software engineering from the ground up — building a real product along the way, not just tutorials. Every commit is a lesson. Every bug is a teacher.
+I'm from a Electrical & Electronic Engineering background. I'm learning software engineering from the ground up — building a real product along the way, not just tutorials. Every commit is a lesson. Every bug is a teacher.
 
 > *"The best time to start was yesterday. The second best time is now."*
 
@@ -107,7 +91,8 @@ I'm not from a CS background. I'm learning software engineering from the ground 
 <div align="center">
 
   [![GitHub](https://img.shields.io/badge/GitHub-thohidu-181717?style=for-the-badge&logo=github)](https://github.com/thohidu)
-  [![Email](https://img.shields.io/badge/Email-reach%20out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thohid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thohid)
+  [![Email](https://img.shields.io/badge/Email-thohid%40bhabona.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thohid@bhabona.com)
 
 </div>
 
