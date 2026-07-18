@@ -60,27 +60,62 @@ const thohid = {
 
 ---
 
-### 📊 GitHub Stats
+### 📍 Where I Am Right Now
+
+```
+Phase 1 ████████░░░░░░░░░░░░  Learning the Web (HTML, CSS, JS)
+Phase 2 ░░░░░░░░░░░░░░░░░░░░  React + Component Thinking
+Phase 3 ░░░░░░░░░░░░░░░░░░░░  Backend + Database (Supabase)
+Phase 4 ░░░░░░░░░░░░░░░░░░░░  Ship Bhabona v1 🚀
+```
+
+---
+
+### 🔥 Contribution Streak
 
 <div align="center">
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=thohidu&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
-  &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thohidu&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9" />
-
+  <img src="https://streak-stats.demolab.com?user=thohidu&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6D00&currStreakLabel=58A6FF" alt="GitHub streak stats" />
 </div>
 
-<div align="center">
+<!--
+  BACKUP STREAK URLs — if the card above ever shows an error, the server is
+  down. Swap the src line above for one of these (all confirmed working):
 
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=thohidu&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6D00&currStreakLabel=58A6FF" />
+  1. Heroku (older host, same colors):
+     https://github-readme-streak-stats.herokuapp.com/?user=thohidu&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6D00&currStreakLabel=58A6FF
 
-</div>
+  2. Community Vercel mirror (tokyonight theme — different look):
+     https://github-readme-streak-stats-eight.vercel.app/?user=thohidu&theme=tokyonight
+
+  3. Demolab plain (no custom colors, just the dark-blue theme):
+     https://streak-stats.demolab.com/?user=thohidu&theme=github-dark-blue&hide_border=true
+-->
+
+<!--
+  GITHUB STATS — ADD LATER (needs a self-hosted Vercel instance)
+
+  The public server github-readme-stats.vercel.app is frequently paused
+  or rate-limited, which is why you saw "Error Fetching Resource".
+  When you have more commits and want real stats, self-host it for free:
+
+    1. Fork https://github.com/anuraghazra/github-readme-stats
+    2. Create a GitHub Personal Access Token
+       (Settings > Developer settings > Personal access tokens)
+    3. Deploy your fork on vercel.com and add the token as env variable PAT_1
+    4. Replace YOUR_VERCEL_URL below with your own deployment URL
+    5. Delete these comment markers to make it visible
+
+  <div align="center">
+    <img height="170" src="https://YOUR_VERCEL_URL/api?username=thohidu&show_icons=true&theme=github_dark&hide_border=true" />
+    <img height="170" src="https://YOUR_VERCEL_URL/api/top-langs/?username=thohidu&layout=compact&theme=github_dark&hide_border=true" />
+  </div>
+-->
 
 ---
 
 ### 🌱 The Journey
 
-I'm from a Electrical & Electronic Engineering background. I'm learning software engineering from the ground up — building a real product along the way, not just tutorials. Every commit is a lesson. Every bug is a teacher.
+I'm from an Electrical & Electronic Engineering background. I'm learning software engineering from the ground up — building a real product along the way, not just tutorials. Every commit is a lesson. Every bug is a teacher.
 
 > *"The best time to start was yesterday. The second best time is now."*
 
