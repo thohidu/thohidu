@@ -11,34 +11,38 @@
 
 ---
 
-### 🧬 `whoami`
+### 📇 Spec Sheet
 
-```javascript
-const thohid = {
-    location: "Dhaka, Bangladesh 🇧🇩",
-    currentlyBuilding: "Bhabona — an EdTech platform for international university applicants",
-    learning: ["Full-Stack Web Development", "Product Thinking", "System Design"],
-    interests: ["EdTech", "Startups", "Open Source", "Solving real problems"],
-    motto: "Ship it, learn from it, make it better."
-};
+```
+┌ DATASHEET ─────────────────────────────────────────────┐
+│                                                        │
+│  PART        Thohid — builder                          │
+│  ORIGIN      Dhaka, Bangladesh                         │
+│  DISCIPLINE  Electrical & Electronic Engineering       │
+│  BUILDING    Bhabona — real university application     │
+│              journeys                                  │
+│  STATUS      Learning the stack, shipping the product  │
+│                                                        │
+└────────────────────────────────────────────────────────┘
 ```
 
 ---
 
 ### 🔭 What I'm Building
 
-<table>
-  <tr>
-    <td width="80" align="center">🎓</td>
-    <td>
-      <strong><a href="https://github.com/thohidu/bhabona">Bhabona</a></strong><br/>
-      A two-sided marketplace where students who've successfully applied to universities abroad share their real application journeys — essays, SOPs, test scores, visa stories, cost of living — so the next generation of applicants doesn't have to figure it all out alone.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/status-actively%20building-brightgreen?style=flat-square" />
-      <img src="https://img.shields.io/badge/stage-Phase%201-blue?style=flat-square" />
-    </td>
-  </tr>
-</table>
+**[Bhabona](https://github.com/thohidu/bhabona)** — real university application journeys, from the students who lived them.
+
+Applying to universities abroad means doing it blind — you never see what actually worked for someone like you. Bhabona changes that. Students who got in share their real journeys — the essays, the scores, the funding, the visa and cost-of-living reality — so the next applicant learns from evidence, not guesswork.
+
+```mermaid
+flowchart LR
+    C(Contributor) --> J(Journey<br/>per degree) --> A(Applications<br/>per university) --> E(Essays · Threads<br/>Interviews · Costs)
+```
+
+<sub>One contributor, many journeys — each unlocked on its own.</sub>
+
+<img src="https://img.shields.io/badge/status-actively%20building-brightgreen?style=flat-square" />
+<img src="https://img.shields.io/badge/stage-Phase%201-blue?style=flat-square" />
 
 ---
 
@@ -60,21 +64,10 @@ const thohid = {
 
 ---
 
-### 📍 Where I Am Right Now
-
-```
-Phase 1 ████████░░░░░░░░░░░░  Learning the Web (HTML, CSS, JS)
-Phase 2 ░░░░░░░░░░░░░░░░░░░░  React + Component Thinking
-Phase 3 ░░░░░░░░░░░░░░░░░░░░  Backend + Database (Supabase)
-Phase 4 ░░░░░░░░░░░░░░░░░░░░  Ship Bhabona v1 🚀
-```
-
----
-
 ### 🔥 Contribution Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=thohidu&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6D00&currStreakLabel=58A6FF" alt="GitHub streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=thohidu&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6D00&currStreakLabel=58A6FF" alt="GitHub streak stats" />
 </div>
 
 <!--
